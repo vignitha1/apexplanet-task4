@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 4 Project</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <h1>Vignitha Portfolio</h1>
+
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#todo">To-Do</a></li>
+            <li><a href="#products">Products</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <h2>Web Developer Intern</h2>
+
+        <p>
+            Building responsive websites using
+            HTML, CSS & JavaScript
+        </p>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+
+        <p>
+            Hello! I'm Vignitha, a Computer Science student
+            passionate about web development and creating
+            interactive websites.
+        </p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="card">
+                <h3>Quiz App</h3>
+                <p>Interactive JavaScript quiz application.</p>
+            </div>
+
+            <div class="card">
+                <h3>To-Do App</h3>
+                <p>Task manager using Local Storage.</p>
+            </div>
+
+            <div class="card">
+                <h3>Portfolio Website</h3>
+                <p>Responsive portfolio design project.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TODO APP -->
+    <section id="todo" class="section">
+
+        <h2>To-Do App with Local Storage</h2>
+
+        <div class="todo-box">
+
+            <input type="text"
+                   id="taskInput"
+                   placeholder="Enter Task">
+
+            <button onclick="addTask()">Add Task</button>
+
+        </div>
+
+        <ul id="taskList"></ul>
+
+    </section>
+
+    <!-- PRODUCT SECTION -->
+    <section id="products" class="section">
+
+        <h2>Product Listing</h2>
+
+        <div class="controls">
+
+            <select id="filterCategory">
+
+                <option value="all">All Categories</option>
+
+                <option value="electronics">Electronics</option>
+
+                <option value="fashion">Fashion</option>
+
+            </select>
+
+            <select id="sortPrice">
+
+                <option value="default">Sort By</option>
+
+                <option value="low">Price: Low to High</option>
+
+                <option value="high">Price: High to Low</option>
+
+            </select>
+
+        </div>
+
+        <div id="productContainer" class="product-grid"></div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
